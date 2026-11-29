@@ -12,8 +12,13 @@
 
 *从主板、屏幕和打印件开始，先把显示、校时与轮播功能跑起来，再推进结构装配。图片为制作过程记录。*
 
-<!-- 有成品照后，可在此加入：![<img width="1280" height="1706" alt="6b478d25ec3f8307f7bbc326ec6feacf" src="https://github.com/user-attachments/assets/714c80cc-29d9-4325-962c-8125e89a16a0" />
-](assets/images/hero.jpg) -->
+## 实物展示
+
+![手表整体外观](assets/images/hero.jpg)
+
+| 今日进度 | 距离周末 |
+| --- | --- |
+| ![今日进度](assets/images/day-progress.jpg) | ![距离周末](assets/images/weekend.jpg) |
 
 ## 五个页面
 
