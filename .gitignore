@@ -1,0 +1,26 @@
+# Personal Wi-Fi settings
+wifi_config.h
+**/wifi_config.h
+.env
+.env.*
+
+# Compiler output and local caches
+build/
+**/build/
+_clock_check/
+*.bin
+*.elf
+*.hex
+*.map
+*.o
+*.a
+*.zip
+
+# Local editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.bak
+*.tmp
